@@ -239,6 +239,14 @@ Optimized for **founders seeking validation, pilots, funding, manufacturing acce
 
 ---
 
+## 🌍 Global programs open to founders in India
+
+| Program Name | Description | How it Helps (One Liner) | Website | Eligibility | Fees / Equity | Location |
+|-------------|------------|--------------------------|---------|-------------|---------------|----------|
+| **Creditable Builder Program** | Rolling builder partnership | Funded $200/month AI plan, builder network and help seeking eligible startup credits | https://creditable.vc/apply | Idea stage onward, deck optional | Free to apply, 7% equity only under a separate signed agreement | Worldwide |
+
+---
+
 ## 🤝 Contributions
 Open a PR to:
 - Add new programs
